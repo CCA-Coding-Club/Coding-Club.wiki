@@ -9,6 +9,7 @@ Whether you’re just starting out or already experienced, this wiki is here to 
 ## About the Club
 
 The **Coding Club** is a student-led group focused on helping members:
+
 - Learn programming fundamentals  
 - Collaborate on small and large projects  
 - Build practical skills in web, game, and app development  
@@ -27,6 +28,7 @@ If you’re new to coding, start here:
    - Install [Git](https://git-scm.com/downloads)
    - Create a [GitHub account](https://github.com/)
    - Learn how to use Git commands:  
+
      ```bash
      git clone <repo_url>
      git add .
@@ -47,13 +49,13 @@ If you’re new to coding, start here:
 
 ## What You’ll Learn
 
-| Category | Skills Covered |
-|-----------|----------------|
-| **Programming** | Python, C++, JavaScript, Java |
-| **Web Development** | HTML, CSS, JavaScript, React |
-| **Software Tools** | Git, GitHub, VS Code |
-| **Algorithms & Logic** | Loops, arrays, sorting, problem-solving |
-| **Projects** | Games, websites, utilities, automation scripts |
+|Category|Skills Covered|
+|---|---|
+|**Programming**|Python, C++, JavaScript, Java|
+|**Web Development**|HTML, CSS, JavaScript, React|
+|**Software Tools**|Git, GitHub, VS Code|
+|**Algorithms & Logic**|Loops, arrays, sorting, problem-solving|
+|**Projects**|Games, websites, utilities, automation scripts|
 
 ---
 
@@ -61,7 +63,7 @@ If you’re new to coding, start here:
 
 We host a mix of hands-on and collaborative sessions:
 
-- **Weekly Workshops** - Learn topics like ... 
+- **Weekly Workshops** - Learn topics like ...
 - **Mini Projects** - Build something small each month (games, websites, bots)  
 - **Coding Challenges** - Test your skills and earn recognition  
 - **Mentorship Sessions** - Pair with advanced members for guidance  
@@ -93,12 +95,14 @@ Here’s a suggested order for learning:
 
 We welcome contributions to this wiki and our projects!  
 You can:
+
 - Add new learning materials or tutorials  
 - Update outdated sections  
 - Fix typos or formatting  
 - Share your own project guides  
 
 To contribute:
+
 1. Fork the repository  
 2. Edit or add content  
 3. Submit a pull request  
@@ -116,7 +120,8 @@ To contribute:
 ## Contact
 
 If you have questions or want to get involved:
-- **Email:** ... 
+
+- **Email:** ...
 - **Discord:** ...
 - **WhatsApp:** ...
 - **GitHub Discussions:** Use the “Discussions” tab in our repo to connect with others  
@@ -124,6 +129,7 @@ If you have questions or want to get involved:
 ---
 
 ### Ready to Get Started?
+
 Check out the **[Python Basics](./Python-Basics)** page to start coding today!
 
 ---

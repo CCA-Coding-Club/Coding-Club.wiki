@@ -1,9 +1,11 @@
 # C++ Basics
+
 > [C++ tutorial link](https://www.geeksforgeeks.org/cpp/c-plus-plus/)
 
 ---
 
 ## Table of Contents
+
 1. [Setup](#1-setup)
 2. [Variables and Data Types](#2-variables-and-data-types)
 3. [Operators](#3-operators)
@@ -40,6 +42,7 @@ int main() {
 }
 ```
 
+
 ---
 
 ## 2. Variables and Data Types
@@ -52,13 +55,13 @@ string name = "Alice";
 bool isStudent = true;
 ```
 
-| Type | Example | Description |
-|------|----------|-------------|
-| int | 5 | Whole numbers |
-| double | 3.14 | Decimal numbers |
-| char | 'A' | Single character |
-| string | "Hello" | Text data |
-| bool | true/false | Logical values |
+|Type|Example|Description|
+|---|---|---|
+|int|5|Whole numbers|
+|double|3.14|Decimal numbers|
+|char|'A'|Single character|
+|string|"Hello"|Text data|
+|bool|true/false|Logical values|
 
 Constants:
 
@@ -70,13 +73,13 @@ const double PI = 3.14159;
 
 ## 3. Operators
 
-| Type | Example | Description |
-|------|----------|-------------|
-| Arithmetic | + - * / % | Basic math |
-| Comparison | == != > < >= <= | Compare values |
-| Logical | && \|\| ! | Combine conditions |
-| Assignment | = += -= *= /= | Update variables |
-| Increment/Decrement | ++ -- | Increase or decrease value |
+|Type|Example|Description|
+|---|---|---|
+|Arithmetic|+ - * / %|Basic math|
+|Comparison|== != > < >= <=|Compare values|
+|Logical|&& \|\| !|Combine conditions|
+|Assignment|= += -= *= /=|Update variables|
+|Increment/Decrement|++ --|Increase or decrease value|
 
 ---
 
